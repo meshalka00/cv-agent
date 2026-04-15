@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+service_account.json
+credentials.json
+*.json
+jobs.csv
+log.txt
+.DS_Store

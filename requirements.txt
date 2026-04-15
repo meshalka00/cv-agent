@@ -1,0 +1,6 @@
+python-jobspy
+requests
+beautifulsoup4
+langdetect
+gspread
+playwright
